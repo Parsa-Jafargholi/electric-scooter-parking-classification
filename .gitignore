@@ -1,0 +1,14 @@
+# Local image dataset and labels (not included in repository)
+Dataset_Images_Final.zip
+scooter_labels_Final2_1.csv
+scooter_split_manifest.csv
+scooter_images/
+*.jpg
+*.jpeg
+*.png
+
+# Python / notebook environment
+__pycache__/
+.ipynb_checkpoints/
+.env
+.venv/
