@@ -97,9 +97,7 @@ The full experimental notebook requires the original private data and either the
 
 ## Notebooks
 
-- [Full deep learning experiments notebook](notebooks/DL_Parsa_Jafargholi_Task1_Scooter_Parking.ipynb) — complete code and saved experimental outputs. GitHub may not render this large notebook; download it and open it locally in Jupyter if needed.
-
-The earlier [EDA and preprocessing notebook](notebooks/scooter_parking_eda_and_preprocessing.ipynb) is retained as a historical record.
+- [Full deep learning experiments notebook](notebooks/scooter_parking_classification.ipynb) — complete code and saved experimental outputs. GitHub may not render this large notebook; download it and open it locally in Jupyter if needed.
 
 See [dataset setup notes](data/README.md) for the expected inputs.
 
