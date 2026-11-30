@@ -1,14 +1,24 @@
-# Local image dataset and labels (not included in repository)
+# Private datasets and labels
+Datasets/
 Dataset_Images_Final.zip
 scooter_labels_Final2_1.csv
 scooter_split_manifest.csv
 scooter_images/
+AI_Images_*.zip
+Implacement_real_add.zip
+Real Add.zip
 *.jpg
 *.jpeg
 *.png
-
-# Python / notebook environment
+*.webp
+# Explicitly reviewed publication figures only
+!assets/**/*.png
+# Model checkpoints
+*.pt
+*.pth
+# Python and notebooks
 __pycache__/
 .ipynb_checkpoints/
 .env
 .venv/
+.DS_Store
