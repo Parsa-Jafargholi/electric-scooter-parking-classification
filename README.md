@@ -95,6 +95,10 @@ pip install -r requirements.txt
 
 The full experimental notebook requires the original private data and either the extracted local dataset layout or the Google Colab archive layout. The dataset, label CSV, and model checkpoints are not distributed here. Saved results are reported from the original Colab experiments; they have not been independently rerun for this repository update.
 
+## Notebooks
+
+- [Full deep learning experiments notebook](notebooks/DL_Parsa_Jafargholi_Task1_Scooter_Parking.ipynb) — complete code and saved experimental outputs. GitHub may not render this large notebook; download it and open it locally in Jupyter if needed.
+
 The earlier [EDA and preprocessing notebook](notebooks/scooter_parking_eda_and_preprocessing.ipynb) is retained as a historical record.
 
 See [dataset setup notes](data/README.md) for the expected inputs.
