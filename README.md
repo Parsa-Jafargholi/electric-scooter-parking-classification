@@ -2,6 +2,12 @@
 
 An applied computer vision project investigating whether photographs can distinguish suitable from unsuitable e-scooter parking and identify specific parking problems. The project compares ImageNet-pretrained CNNs, image augmentation, and additional real versus AI-generated training images.
 
+[View the complete experimental notebook](notebooks/scooter_parking_classification.ipynb) · [Dataset and setup notes](data/README.md)
+
+## Project objective
+
+Improper e-scooter parking can obstruct pavements and create accessibility issues. This project explores image-based classification as a potential screening tool, rather than an automated enforcement system. It investigates two questions: which transfer-learning baseline performs better, and whether additional real or synthetic images improve recognition of specific parking conditions.
+
 ## Key results
 
 | Task | Best observed configuration | Test accuracy | Macro-F1 |
@@ -85,23 +91,41 @@ The best observed four-class configuration used 120 additional real training ima
 - Similar locations may occur across partitions; earlier test results informed later experiments. A new location-disjoint test set should be reserved before further model selection.
 - Predictions are intended as a prompt for human review, not proof that parking is authorised or safe.
 
+## Repository structure
+
+```text
+electric-scooter-parking-classification/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── data/
+│   └── README.md
+└── notebooks/
+    └── scooter_parking_classification.ipynb
+```
+
 ## Running the project
 
-Install dependencies:
+Clone the repository (GitHub access is required while it is private), install dependencies, and open the notebook:
 
 ```bash
+git clone https://github.com/Parsa-Jafargholi/electric-scooter-parking-classification.git
+cd electric-scooter-parking-classification
 pip install -r requirements.txt
+jupyter notebook notebooks/scooter_parking_classification.ipynb
 ```
+
+The notebook can be inspected without retraining. To rerun all experiments, follow the dataset setup notes and configure the paths for your environment.
 
 The full experimental notebook requires the original private data and either the extracted local dataset layout or the Google Colab archive layout. The dataset, label CSV, and model checkpoints are not distributed here. Saved results are reported from the original Colab experiments; they have not been independently rerun for this repository update.
 
-## Notebooks
+## Complete notebook
 
 - [Full deep learning experiments notebook](notebooks/scooter_parking_classification.ipynb) — complete code and saved experimental outputs. GitHub may not render this large notebook; download it and open it locally in Jupyter if needed.
 
 See [dataset setup notes](data/README.md) for the expected inputs.
 
-## Tools
+## Technology stack
 
 Python, pandas, matplotlib, Pillow, PyTorch, torchvision, scikit-learn and Google Colab.
 
