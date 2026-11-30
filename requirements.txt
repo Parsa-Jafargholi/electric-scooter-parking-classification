@@ -3,3 +3,5 @@ matplotlib
 Pillow
 torch
 torchvision
+scikit-learn
+jupyter
