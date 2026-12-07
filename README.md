@@ -8,6 +8,8 @@ An applied computer vision project investigating whether photographs can disting
 
 Improper e-scooter parking can obstruct pavements and create accessibility issues. This project explores image-based classification as a potential screening tool, rather than an automated enforcement system. It investigates two questions: which transfer-learning baseline performs better, and whether additional real or synthetic images improve recognition of specific parking conditions.
 
+![Scooter parking classification workflow from 508 labelled photos to binary and four-class test results](assets/scooter-parking-classification-overview.webp)
+
 ## Key results
 
 | Task | Best observed configuration | Test accuracy | Macro-F1 |
@@ -98,6 +100,8 @@ electric-scooter-parking-classification/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
+├── assets/
+│   └── scooter-parking-classification-overview.webp
 ├── data/
 │   └── README.md
 └── notebooks/
